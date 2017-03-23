@@ -3,9 +3,8 @@ As a project of IA I develop a hardware and software of to stabilize an inverted
 The HW consisted in a webcam, a stroboscopic light, an DC motor with its H-bridge, a signal conditioning to be connected to a PC, and an inverted pendulum . 
 The SW consisted in a fuzzy logic controller, an artificial vision system that measures the state of the pendulum.
 
-![](https://github.com/GusRep/Inverted-Pendulum-and-Computer-Vision/blob/master/carrito.jpg)
-
 Results  :)
+
 ![](https://github.com/GusRep/Inverted-Pendulum-and-Computer-Vision/blob/master/stop01.jpg)
 ![](https://github.com/GusRep/Inverted-Pendulum-and-Computer-Vision/blob/master/stop02.jpg)
 
