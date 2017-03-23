@@ -11,3 +11,12 @@ Results  :)
 Rules and sets (fuzzy logic controller):
 ![](https://github.com/GusRep/Inverted-Pendulum-and-Computer-Vision/blob/master/reglas.jpg)
 
+Motor driver:
+![](https://github.com/GusRep/Inverted-Pendulum-and-Computer-Vision/blob/master/Esquematico.jpg)
+
+Fist HW version - Lego:
+![](https://github.com/GusRep/Inverted-Pendulum-and-Computer-Vision/blob/master/completo.JPG)
+
+DC motor: 
+![](https://github.com/GusRep/Inverted-Pendulum-and-Computer-Vision/blob/master/motor.JPG)
+
