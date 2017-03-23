@@ -14,7 +14,7 @@ Rules and sets (fuzzy logic controller):
 Motor driver:
 ![](https://github.com/GusRep/Inverted-Pendulum-and-Computer-Vision/blob/master/Esquematico.jpg)
 
-Fist HW version - Lego:
+First HW version - Lego:
 ![](https://github.com/GusRep/Inverted-Pendulum-and-Computer-Vision/blob/master/completo.JPG)
 
 DC motor: 
