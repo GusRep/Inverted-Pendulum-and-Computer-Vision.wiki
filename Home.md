@@ -8,7 +8,7 @@ Results  :)
 ![](https://github.com/GusRep/Inverted-Pendulum-and-Computer-Vision/blob/master/stop01.jpg)
 ![](https://github.com/GusRep/Inverted-Pendulum-and-Computer-Vision/blob/master/stop02.jpg)
 
-Rules and sets (fuzzy logic controller):
+Fuzzy sets corresponding to the 11 decision rules (fuzzy logic controller):
 ![](https://github.com/GusRep/Inverted-Pendulum-and-Computer-Vision/blob/master/reglas.jpg)
 
 Motor driver:
